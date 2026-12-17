@@ -1,0 +1,8 @@
+{
+  "description": "An AI film creation workbench with an infinite canvas, text/image/video/audio nodes connected by links, a director's desk for staging shots and cameras, a skills library, and project statistics with backup export and import.",
+  "entry": "client/dist/index.html",
+  "name": "影像创作工作台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ying-xiang-chuang-zuo-gong-zuo-tai"
+}
